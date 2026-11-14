@@ -242,4 +242,74 @@ const photosData = [
     category: "Forza Horizon 6",
     imageUrl: "imgs/forza6/2483190_20260523203819_1.png"
   }, 
+    {
+    id: 34,
+    title: "Midnight Suns",
+    game: "Midnight Suns",
+    category: "Midnight Suns",
+    imageUrl: "imgs/midnightsuns/368260_20260903190611_1.png"
+  }, 
+    {
+    id: 35,
+    title: "Seclusa",
+    game: "Seclusa",
+    category: "Seclusa",
+    imageUrl: "imgs/seclusa/2116610_20260218190851_1.png"
+  }, 
+    {
+    id: 36,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260519111806_1.png"
+  }, 
+    {
+    id: 37,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260519111806_1.png"
+  }, 
+    {
+    id: 38,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260531134505_1.png"
+  }, 
+    {
+    id: 39,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260525155417_1.png"
+  }, 
+    {
+    id: 40,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260530120024_1.png"
+  }, 
+    {
+    id: 41,
+    title: "Lushfoil Photo Sim",
+    game: "Lushfoil Photo Sim",
+    category: "Lushfoil Photo Sim",
+    imageUrl: "imgs/lushfoil/IMG_0322.png"
+  }, 
+    {
+    id: 42,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_250615_18321800000.png"
+  }, 
+    {
+    id: 43,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_250624_11421300000.png"
+  }, 
 ];
