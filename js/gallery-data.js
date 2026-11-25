@@ -5,7 +5,6 @@ const galleryProfile = {
   avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
   socials: [
     { name: "Blog", icon: "globe", url: "https://miqito.com.br" },
-    { name: "Twitter / X", icon: "twitter", url: "https://x.com/_miqito_" },
     { name: "Instagram", icon: "instagram", url: "https://instagram.com/vp.miqito" }
   ]
 };
@@ -311,5 +310,47 @@ const photosData = [
     game: "Stellar Blade",
     category: "Stellar Blade",
     imageUrl: "imgs/stellarblade/StellarBlade_250624_11421300000.png"
+  }, 
+    {
+    id: 44,
+    title: "Midnight Suns",
+    game: "Midnight Suns",
+    category: "Midnight Suns",
+    imageUrl: "imgs/midnightsuns/368260_20260901203011_1.png"
+  }, 
+    {
+    id: 45,
+    title: "Seclusa",
+    game: "Seclusa",
+    category: "Seclusa",
+    imageUrl: "imgs/seclusa/2116610_20260219110511_1.png"
+  }, 
+    {
+    id: 46,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260519211218_1.png"
+  }, 
+    {
+    id: 47,
+    title: "Dead Or Alive 6",
+    game: "Dead Or Alive 6",
+    category: "Dead Or Alive 6",
+    imageUrl: "imgs/doa6/DOA6LR_cdwEpqr3mX.png"
+  }, 
+    {
+    id: 48,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_261124_20202200000.png"
+  }, 
+    {
+    id: 49,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_261125_19505800000.png"
   }, 
 ];
