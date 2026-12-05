@@ -353,4 +353,32 @@ const photosData = [
     category: "Stellar Blade",
     imageUrl: "imgs/stellarblade/StellarBlade_261125_19505800000.png"
   }, 
+    {
+    id: 50,
+    title: "Forza Horizon 6",
+    game: "Forza Horizon 6",
+    category: "Forza Horizon 6",
+    imageUrl: "imgs/forza6/2483190_20260606182627_1.png"
+  }, 
+      {
+    id: 51,
+    title: "Lushfoil Photo Sim",
+    game: "Lushfoil Photo Sim",
+    category: "Lushfoil Photo Sim",
+    imageUrl: "imgs/lushfoil/IMG_0174.png"
+  }, 
+      {
+    id: 52,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_250716_12275700000.png"
+  }, 
+      {
+    id: 53,
+    title: "Stellar Blade",
+    game: "Stellar Blade",
+    category: "Stellar Blade",
+    imageUrl: "imgs/stellarblade/StellarBlade_250720_21431000000.png"
+  }, 
 ];
