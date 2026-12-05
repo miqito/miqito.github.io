@@ -256,13 +256,6 @@ const photosData = [
     imageUrl: "imgs/seclusa/2116610_20260218190851_1.png"
   }, 
     {
-    id: 36,
-    title: "Forza Horizon 6",
-    game: "Forza Horizon 6",
-    category: "Forza Horizon 6",
-    imageUrl: "imgs/forza6/2483190_20260519111806_1.png"
-  }, 
-    {
     id: 37,
     title: "Forza Horizon 6",
     game: "Forza Horizon 6",
